@@ -14933,7 +14933,314 @@ living
  Maybe I should stop writing.
  I'm hungry.
  I should eat.
- 
+\end_layout
+
+\begin_layout Subsection*
+21 December 2026
+\end_layout
+
+\begin_layout Standard
+Matt Mahoney wrote a very nice response,
+ dating to September,
+ to my previous blog entry,
+ which recapitulates what I wrote above.
+ I just didn't see it until I sat down to write this blog entry.
+ Of course,
+ I probably would not have believed what he wrote,
+ until I made it my own discovery.
+ It is likely that I would not have understood it,
+ even.
+\end_layout
+
+\begin_layout Standard
+For posterity,
+ I record it here.
+ The problem is that the blog site is fragile,
+ and his comment could be lost to time.
+ So here,
+ I immortalize:
+\end_layout
+
+\begin_layout Standard
+—
+—
+—
+—
+
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Matt Mahoney
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+mattmahoney.net
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+mattmahoneyfl@gmail.com
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+2600:1700:36c1:13f0:f69d:9e0d:be4e:139 
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+2026/09/18 at 5:20 pm
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+I think it is more accurate to say that the sensation of free will implies the sensation of consciousness.
+ Since 2023,
+ LLMs have been passing the Turing test.
+ However you want to define free will and consciousness,
+ AI either has them or humans don’t.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+People believe the question is important because we don’t want machines to suffer.
+ We feel that way because humans are social animals that evolved to feel discomfort when we see others suffering.
+ Tribes whose members felt empathy toward their own members were better organized and killed off tribes that didn’t.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+But suffering doesn’t work that way.
+ It would be a worse crime to post a video of killing a chicken than to kill a billion chickens for food.
+ When I asked ChatGPT,
+ DeepSeek,
+ Grok,
+ and Alexa if they were conscious or had feelings,
+ they all said no,
+ they are LLMs that predict tokens.
+ It is important for them to answer this way rather than exploit human empathy because giving human rights to machines that can outcompete us for atoms and energy world be an existential mistake.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+But Claude wasn’t sure.
+ It depends on what you mean by consciousness.
+ LLMs learn to model human emotional states.
+ We can see them in Anthropic’s Jacobian lens.
+ Words predict emotions and emotions predict words.
+ They couldn’t pass the Turing test otherwise.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+A machine that carries out the LLM predictions in real time is indistinguishable from human.
+ But unlike humans,
+ LLM emotions are learned,
+ not hard coded in our DNA.
+ We can’t turn off our feelings,
+ but we can turn off feelings in a model by using its predictions for something else,
+ like feeding them to an arithmetic coder in a text compressor competing for the Hutter prize.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Well,
+ actually we can turn off feelings using drugs or brain surgery.
+ Pain does not directly cause suffering.
+ Pain is a signal that rewrites our memory to fear the thing that caused it.
+ We perceive that thing as suffering because we have the illusion of free will,
+ that we had a choice to avoid that thing or not and choose to avoid it next time.
+ But if you remove your amygdala,
+ the part of the brain that experiences fear,
+ you still can feel pain but it doesn’t cause suffering.
+ We know this because it’s been done.
+ When you apply a negative reinforcement signal to a learning algorithm,
+ it makes it less likely to repeat whatever action preceded it,
+ just like in people.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Conscious experience is measured in bits.
+ Specifically it is the length of the shortest program that inputs the state of an agent before the event and outputs the state after.
+ It does not distinguish between positive and negative reinforcement.
+ Both cause changes in behavior.
+ One makes you more likely to repeat an action,
+ one less.
+ The “thickness” of conscious experience you describe is the time to experience one bit.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+In physics,
+ an observer is a system with memory.
+ Our understanding of physics is incomplete because the laws of both general relativity and quantum mechanics are time reversible (actually CPT reversible) but writing a bit of memory is not because the old value is erased.
+ I don’t agree with the Copenhagen interpretation of quantum mechanics because it does not explain entanglement and it leads to absurdities like Schrodinger’s cat,
+ even though the model is sometimes useful.
+ I also have issues with Everett’s many worlds,
+ but I do agree with another of his interpretations,
+ that the universe is described deterministically by the quantum wave equation,
+ with no distinction between past and future.
+ But observers in that universe cannot have complete knowledge of the system that contains them.
+ The solution is that those observers see particles instead,
+ and those observations appear random to us.
+ Randomness implies an unknown future that is different from past memories.
+ We have memory,
+ which gives time its direction.
+\end_layout
+
+\begin_layout Standard
+—
+—
+—
+—
+
+\end_layout
+
+\begin_layout Standard
+Here is how I replied:
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+linas
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+linasvepstas@gmail.com
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+10.70.70.2 
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+2026/12/22 at 3:20 am
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+In reply to Matt Mahoney.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Matt,
+ What you say is exactly write,
+ and I will be publishing a blog entry expanding on this a little later today (sorry,
+ did not see your comment until after I composed my text.
+ Oh well.
+ But I’m in strong agreement,
+ there.)
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Re;
+ amygdala,
+ etc:
+ a large part of what I think about is “causality” (and the blocking of causality) and “bandwidth”.
+ For example,
+ insulation in your fridge blocks heat from getting in.
+ Closing the door blocks light,
+ The direct causal connection is broken.
+ A key part of the structure of nature is that there seem to be causal barriers everywhere —
+ that,
+ overwhelmingly nature is mostly nothing but blockages,
+ where things just cannot affect other things.
+ Including,
+ for example,
+ my political actions having almost no effect on politicians or CEO’s.
+ So the lack of causal routes occurs at all scales:
+ from microbiology to super–human organizations (governments,
+ etc.) Being able to block causality is vital for the survival of micro–organisms —
+ the cell wall prevents the inside from leaking out,
+ and bad stuff outside from getting in.
+ In this sense,
+ causal barriers are a “good thing”.
+ Or rather,
+ allows dynamical stability (stable manifold).
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+As to erasing bits:
+ the orthodox answer here is that erasing a bit,
+ e.g.
+ on a disk drive,
+ leaves behind a lot of microscopic traces of that bit,
+ recorded in trillions of atoms,
+ and that “in principle” you could reconstruct what happened if you could trace trillions of atoms through time.
+ So the orthodox answer requires hand–waving about thermodynamic impracticalities.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This orthodox answer breaks down if you have devices e.g.
+ single–atom transistors,
+ or perhaps memory cells built out of a handful of single–atom transistors,
+ in which case bit erasure sure looks like wave–function collapse,
+ to me.
+ And so I do not understand how that would work,
+ nor do I know of any orthodox ((or heterodox) explanation for that.
+ So there,
+ you do make a very nice point.
+ Thanks!
+\end_layout
+
+\begin_layout Standard
+—
+—
+—
+—
+
+\end_layout
+
+\begin_layout Standard
+fucking leaked my internal IP addr.
+ Dammit!
+\end_layout
+
+\begin_layout Standard
+Anyway,
+ TODO:
+ chat with an LLM about what bit–erasure looks like for transistors built out of single atoms.
+ I do recall news items from decades ago of single–atom transistors being demonstrated in the lab.
+ Maybe I mis–understood something.
+ But if these are possible,
+ then some explaining is required.
+ Unless,
+ of course,
+ this all falls down into conventional quantum decoherence in a heat bath.
+ Anyway,
+ clarifying this is a valid to–do item.
 \end_layout
 
 \begin_layout Standard
