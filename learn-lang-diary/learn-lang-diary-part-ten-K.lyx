@@ -15243,6 +15243,638 @@ Anyway,
  clarifying this is a valid to–do item.
 \end_layout
 
+\begin_layout Subsection*
+22 December 2026
+\end_layout
+
+\begin_layout Standard
+Working with Qwen4,
+ and subagents and trying to write the blog entry above.
+ And it suddenly strikes me that much of what we call pain and emotional state derives from subagent reports.
+ For example,
+ when my stomach hurts,
+ it is because my enteric brain is reporting some kind of imbalance in my digestive tract.
+ The intended message is 
+\begin_inset Quotes eld
+\end_inset
+
+not good,
+ do something about it
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Similarly if I stub my toe,
+ burn my hand,
+ etc.
+ This is me,
+ personally experiencing subjective pain qualia,
+ as a mammal.
+ But presumably,
+ something similar happens for a jellyfish under attack by a predator.
+ The intended message is 
+\begin_inset Quotes eld
+\end_inset
+
+being attacked,
+ do something
+\begin_inset Quotes erd
+\end_inset
+
+ and the ideal response is 
+\begin_inset Quotes eld
+\end_inset
+
+flee from predator
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Described mechanically in this way,
+ it sounds a lot like a mechanical speed regulator on a steam locomotive:
+ a feedback loop.
+ By convention,
+ steam locomotives do not have an inner subjective life.
+ What about jellyfish:
+ are they more like humans or like steam locomotives?
+ Or thermostats?
+ The thermostat is an extreme case:
+ one bit of regulation.
+ Awareness of temperature,
+ but no awareness of self.
+ The awareness of temperature is with respect to self,
+ however.
+ The self has an explicit set–point,
+ against which all temperature comparisons are made.
+ That is,
+ the temperature judgment is with respect to self,
+ that is to say,
+ self–oriented.
+\end_layout
+
+\begin_layout Standard
+OK.
+ maybe this is a waste of time.
+ Lets do it anyway.
+ The thermostat,
+ as an agent has an inside and an outside.
+ The inside contains the set point.
+ A sensory device crosses the barrier between inside and outside,
+ and it brings a temperature measurement from the outside to the inside.
+ This sensed temperature is compared to the set point.
+ The comparison provides one bit of information:
+ is the sensed temperature above or below the set point?
+ This one bit of information is used to generate a motor action.
+ The motor action is another organ that penetrates from the inside (where the decision was made) to the outside (where the heating/cooling apparatus is located).
+ Thus,
+ we seem to be able to say 
+\begin_inset Quotes eld
+\end_inset
+
+a thermostat has awareness of temperature,
+ and that awareness is calibrated with regard to self
+\begin_inset Quotes erd
+\end_inset
+
+.
+ We also seem to have a definition of one bit of semantic information.
+ The sensory measurement performed on exterior conditions is compared to the internal set–point:
+ this is the semantics,
+ the meaningful state,
+ for a thermostat.
+ The external temperature reading only has meaning to the thermostat in so far as it can be compared tom the internal set point.
+ The comparison appears to take the form of a mathematical inequality,
+ and can have only two mathematical results:
+ true or false.
+ This is where the 
+\begin_inset Quotes eld
+\end_inset
+
+only one bit
+\begin_inset Quotes erd
+\end_inset
+
+ comes from.
+ That bit only converts to an informational bit due to the semantic interpretation of the measurement with regards to the set point.
+ That is,
+ there are two distinct 
+\begin_inset Quotes eld
+\end_inset
+
+bits
+\begin_inset Quotes erd
+\end_inset
+
+ in this model:
+ the bit that corresponds to a judgment of mathematical inequality,
+ and the bit that carries semantic meaning resulting from comparison of agent–external situations (the sensed temp) to the agent–internal 
+\begin_inset Quotes eld
+\end_inset
+
+world model
+\begin_inset Quotes erd
+\end_inset
+
+ (the set point of the thermostat).
+ That is,
+ the semantic bit of information arises due to the passage of sensations from the external world to the innards of the agent,
+ and processes occurring within the agent to reconcile the sensory data with the internal state data.
+ For the thermostat,
+ the process that occurs within the agent just so happens to have the form of a mathematical inequality,
+ producing one mathematical bit,
+ which then converts to one semantic bit,
+ which is used to drive a motor control.
+ 
+\end_layout
+
+\begin_layout Standard
+Much of the confusion in the above paragraph has to do with the fact that the concept of 
+\begin_inset Quotes eld
+\end_inset
+
+one bit
+\begin_inset Quotes erd
+\end_inset
+
+ occurs in multiple places,
+ so the analysis of 
+\begin_inset Quotes eld
+\end_inset
+
+what bit is it
+\begin_inset Quotes erd
+\end_inset
+
+ becomes confused.
+ The log-2 of the binary true–false of a mathematical comparison operator just so happens to correspond to the semantic binary bit of performing a sensory measurement and reconciling it with agent internal state.
+ Always just one bit,
+ expcet that one is 
+\begin_inset Quotes eld
+\end_inset
+
+informational
+\begin_inset Quotes erd
+\end_inset
+
+ and the other is 
+\begin_inset Quotes eld
+\end_inset
+
+semantic
+\begin_inset Quotes erd
+\end_inset
+
+.
+ To be clear:
+ the thermostat does not give a shit about mathematics or information,
+ but it cares deeply about semantics:
+ about 
+\begin_inset Quotes eld
+\end_inset
+
+doing the right thing
+\begin_inset Quotes erd
+\end_inset
+
+ in it's sensory–to–motor conversion process.
+ It just so happens that in this example,
+ the informational bit is the same as the semantic bit.
+\end_layout
+
+\begin_layout Standard
+Again:
+ the thermostat is 
+\begin_inset Quotes eld
+\end_inset
+
+aware
+\begin_inset Quotes erd
+\end_inset
+
+ of temperature.
+ This awareness is the whole point of being a thermostat.
+ It gives the life of a thermostat 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+.
+ The meaningness of it's existence is to generate actions based on sensations.
+ It's actions are limited to one informational bit.
+ That one informational bit appears outside of the agent,
+ and that informational bit is used to drive the heating/cooling apparatus.
+ That informational bit,
+ manifesting external to the agent,
+ is derived from the semantic bit,
+ manifested internal to the agent.
+ These are two distinct 
+\begin_inset Quotes eld
+\end_inset
+
+bits
+\begin_inset Quotes erd
+\end_inset
+
+,
+ but they are welded to one–another.
+ They change not only in lock–step in time,
+ but are somehow welded together even more strongly:
+ they are 
+\begin_inset Quotes eld
+\end_inset
+
+the same bit
+\begin_inset Quotes erd
+\end_inset
+
+,
+ in a certain sense.
+ Well,
+ in the obvious sense.
+ What is not obvious is the possibility that,
+ in more complex agents,
+ the semantic information may not be the same as the information arising from motor actions carried out on the external world.
+ In my case,
+ I have a rich semantic life going on inside my head,
+ but only a limited amount of movements in my fingers to keyboard.
+ I can measure the number of keystrokes per minute,
+ and assign an informational bit value to this.
+ I do not know how to measure the informational content of the semantic subjective feelings going on inside my head.
+\end_layout
+
+\begin_layout Standard
+Phew.
+ Not sure what I learned there,
+ except that semantics is not the same as information – but we knew that already.
+ And that the word 
+\begin_inset Quotes eld
+\end_inset
+
+bit
+\begin_inset Quotes erd
+\end_inset
+
+ can be meaningfully used only with respect to information,
+ whereas the meaning of semantic information is utterly hazy and unclear.
+ Sheesh.
+\end_layout
+
+\begin_layout Standard
+OK,
+ we lost sight of the initial insight.
+ The insight is that the subjective state arises from communications between agents:
+ my enteric brain transmits reports up to my brain stem;
+ these are two distinct reports.
+ The message is information about my stomach,
+ and it is informational.
+ But that information becomes semantic,
+ once it enters my brain stem.
+ The perception becomes 
+\begin_inset Quotes eld
+\end_inset
+
+it hurts
+\begin_inset Quotes erd
+\end_inset
+
+.
+ That is,
+ the informational message 
+\begin_inset Quotes eld
+\end_inset
+
+something is up with the stomach
+\begin_inset Quotes erd
+\end_inset
+
+ converts into the semantic content 
+\begin_inset Quotes eld
+\end_inset
+
+my stomach hurts
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Note,
+ by the way,
+ the word 
+\begin_inset Quotes eld
+\end_inset
+
+my
+\begin_inset Quotes erd
+\end_inset
+
+:
+ this is a locational measurement with respect to self:
+ the stomach is 
+\begin_inset Quotes eld
+\end_inset
+
+mine
+\begin_inset Quotes erd
+\end_inset
+
+,
+ in the same way that the thermostats set–point belongs to the thermostat.
+ Measurements of the stomach are with respect to self,
+ and the semantic content arises because it is content processed with respect to self.
+ That is,
+ the thermostat combines an external temperature reading with the self–internal set point to obtain a meaningful bit of information.
+ Here,
+ the brain stem combines the external report about the stomach with the self–internal set point that certain messages are indicative of badness,
+ to derive the meaningful,
+ semantics state of subjective pain.
+ That is,
+ there is a mechanistic process that evaluates incoming informational messages from the enteric–brain–agent,
+ and categorizes those messages as exceeding the bounds of normal,
+ generating one bit (??) of information 
+\begin_inset Quotes eld
+\end_inset
+
+not normal
+\begin_inset Quotes erd
+\end_inset
+
+ and perhaps another bit of information 
+\begin_inset Quotes eld
+\end_inset
+
+not normal in the bad direction
+\begin_inset Quotes erd
+\end_inset
+
+.
+ These bits of information become semantic inside the brainstem,
+ which generates motor actions in response.
+ The motor actions take the form of additional informational messages beamed up to the cerebellum,
+ the cerebrum,
+ the amygdala,
+ where those informational messages are converted to the semantic interpretation of pain.
+ (
+\begin_inset Quotes eld
+\end_inset
+
+my stomach hurts
+\begin_inset Quotes erd
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Standard
+This is a network of agents,
+ exchanging information with one–another:
+ it becoming information when it exits the agent and goes into the exterior.
+ This information is measurable with information theory in a fairly unambiguous way.
+ Take the log2 of all possible motor actions on this particular motor channel.
+ i.e.
+ it becomes Shannon information.
+ It is Shannon information because it is on a channel,
+ and that channel can be characterized,
+ and the information passing through it can be measured in terms of bits.
+ But that channel terminates inside an agent,
+ and the information coming in through that channel is folded into the agent process.
+ The agent process derives semantic meaning as a result of that processing.
+ The semantic meaning has no clear informational structure that I can make out.
+ I don't know how to count the number of bits in it.
+\end_layout
+
+\begin_layout Standard
+To be more precise:
+ I can measure the informational bits in messages written with strings of 26 letters:
+ it is the message length times log–base–two of 26.
+ However,
+ in the English language,
+ not all strings of 26 letters occur with uniform frequency.
+ Thus,
+ one can perform compression.
+ All algorithmic compression schemes necessarily apply a semantic overlay onto the input (plain–text) stream.
+ For example,
+ run–length encoding elevates a run of repeated symbols to the semantic idea of 
+\begin_inset Quotes eld
+\end_inset
+
+here is a run
+\begin_inset Quotes erd
+\end_inset
+
+.
+ A decoder for RLE has to share the same semantic understanding,
+ otherwise it would not be able to decode the RLE ciphertext.
+ In this sense,
+ encoders and decoders are agents:
+ they have an outside,
+ an inside,
+ a boundary between the two.
+ An encoder has a sensory organ,
+ which admits a plain–text stream.
+ A process running inside the agent,
+ having self–oriented content,
+ e.g.
+ the algorithm itself,
+ all of its RLE tables,
+ assorted process state:
+ this all is maintained inside the agent.
+ The encoding agent then has a motor subsystem,
+ which spews out the encoded (cipher–text) stream.
+ We can measure the Shannon entropy of these two streams,
+ and find that they are not the same.
+ The encoding algorithm folded the incoming informational bits into a nondescript process state,
+ thereby creating semantic meaning.
+ In this example,
+ for the RLE algorithm,
+ a run of repeated bytes 
+\begin_inset Quotes eld
+\end_inset
+
+means
+\begin_inset Quotes erd
+\end_inset
+
+ that 
+\begin_inset Quotes eld
+\end_inset
+
+there is a run
+\begin_inset Quotes erd
+\end_inset
+
+,
+ and the algo can encode runs with run–lengths.
+ The output is again bytes,
+ but these are now just informational bytes,
+ lacking in meaning.
+ The fact that they represent something,
+ or that they mean something is unknown and unknowable to anyone who is not an RLE decoder.
+\end_layout
+
+\begin_layout Standard
+Some care here.
+ Of course if the stream is RLE–encoded English text,
+ and the ciphertext is handed over to a human cryptanalyst,
+ they will promptly be able to recognize that it is RLE,
+ and to decode it.
+ This is in large part due to the ability to recognize the underlying English.
+ If instead it was an encoding of random noise,
+ this might be harder.
+ The cryptanalyst might be able to discover encoding patterns,
+ but given that the plaintext was random noise,
+ the extraction of any further 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+ is impossible.
+\end_layout
+
+\begin_layout Standard
+The same could be said if the human cryptanalyst is replaced with an algorithm or a super–intelligence.
+ All three,
+ the human,
+ the algorithm,
+ the super–intelligence are agents,
+ and,
+ as agents,
+ they are able to convolve inputs with internal processes to obtain semantic infromation from input streams.
+\end_layout
+
+\begin_layout Standard
+Thus,
+ we deduce that 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+ is to be associated with the fluctuating process state evolving inside of agents.
+ External to the agent,
+ there is only information.
+ Internal to the agent,
+ there is meaning.
+ Agents might be able to extract meaning from informational messages,
+ but that does not imply that the message is meaningful all by itself.
+ Without an agent (a decoding algorithm),
+ the message may as well be random noise.
+\end_layout
+
+\begin_layout Standard
+That is,
+ meaning arises only with respect to the internal processes of an agent.
+\end_layout
+
+\begin_layout Standard
+What have we learned here?
+ Well,
+ that algorithms are agents.
+ That is,
+ algorithms meet the definitions of being an agent:
+ there's an inside,
+ an outside,
+ a boundary separating the two,
+ and sensory channels that move stuff from the outside in,
+ and motor channels that move inside stuff out.
+ The 
+\begin_inset Quotes eld
+\end_inset
+
+world model
+\begin_inset Quotes erd
+\end_inset
+
+ of the agent includes the algorithmic state.
+ The 
+\begin_inset Quotes eld
+\end_inset
+
+self
+\begin_inset Quotes erd
+\end_inset
+
+ is the algorithm itself,
+ with its internal process state.
+ The algorithmic processing is with respect to the self.
+ This is in analogy to the thermostat,
+ which processes temperature measurements with respect to the set–point inside the self.
+\end_layout
+
+\begin_layout Standard
+What have we learned here?
+ We have yet more examples of agents,
+ again,
+ quite abstract examples.
+ We have a definition of semantics or meaning that defines it with regard to processes internal to the agent.
+ We notice that such processes are always with respect to the self.
+\end_layout
+
+\begin_layout Standard
+What we do not have is any actionable description of subjective awareness.
+ We can say that a thermostat is 
+\begin_inset Quotes eld
+\end_inset
+
+aware
+\begin_inset Quotes erd
+\end_inset
+
+ of the temperature,
+ or that an RLE decoder is 
+\begin_inset Quotes eld
+\end_inset
+
+aware
+\begin_inset Quotes erd
+\end_inset
+
+ of RLE messages.
+ Neither can be said to be self–aware,
+ which leave the term 
+\begin_inset Quotes eld
+\end_inset
+
+subjective experience
+\begin_inset Quotes erd
+\end_inset
+
+ in limbo.
+ That is,
+ we want to say that the thermostat is subjectively aware of the temperature,
+ because the measurement is with respect to the self (with respect to the set point within the self),
+ but this 
+\begin_inset Quotes eld
+\end_inset
+
+subjective awareness
+\begin_inset Quotes erd
+\end_inset
+
+ or 
+\begin_inset Quotes eld
+\end_inset
+
+subjetive experience
+\begin_inset Quotes erd
+\end_inset
+
+ is so distant from human self–awareness,
+ that there is no bridge between the two.
+\end_layout
+
+\begin_layout Standard
+Anyway,
+ a large spillage of paragraphs,
+ with only a minor movement in my understanding of what information is.
+\end_layout
+
 \begin_layout Standard
 x
 \end_layout
