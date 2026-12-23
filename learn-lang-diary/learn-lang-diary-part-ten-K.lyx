@@ -17253,6 +17253,67 @@ Several remarks follow.
 \end_layout
 
 \begin_layout Standard
+First,
+ the size of this space can be fantastically large.
+ Per headlines,
+ the frontier models at Anthropic,
+ OpenAI have a space that includes proofs of the Riemann Hypothesis,
+ etc.
+ That is to say,
+ these models can generate strings of tokens that include this proof.
+\end_layout
+
+\begin_layout Standard
+Second,
+ much earlier,
+ I expressed confusion about how to measure the volume of this latent space,
+ and how to measure distances.
+ But now,
+ given that there is an actual topology,
+ there are multiple concepts of volume and distance that can be applied.
+\end_layout
+
+\begin_layout Standard
+Third:
+ being human seems to be entirely analogous.
+ My past is unalterable.
+ My present is generating my future at the speed of light.
+ My future is a latent space of possibilities.
+ it is topologizable,
+ I guess,
+ by analogy,
+ although this is much much tougher,
+ because instead of strings of tokens,
+ I've got sequences of past light cones,
+ and these stack oddly,
+ because each part of my brain has a slightly different past light cone.
+\end_layout
+
+\begin_layout Standard
+So the future–me is that part of the future that is causally accessible to me from write now.
+ This future me 
+\begin_inset Quotes eld
+\end_inset
+
+does not exist
+\begin_inset Quotes erd
+\end_inset
+
+ in one sense.
+ In the sense that it is not made out of atoms.
+ Yet.
+ Only the present–me is made out of atoms.
+ In another sense,
+ the future–me exists as a region of this Platonic space of futures...
+ which is topologizable and filterable ...
+\end_layout
+
+\begin_layout Standard
+I'm sleepy.
+ I'm gonna take a nap.
+\end_layout
+
+\begin_layout Standard
 x
 \end_layout
 
