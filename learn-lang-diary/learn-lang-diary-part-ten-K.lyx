@@ -16788,7 +16788,7 @@ Its clear that the weight matrices and tensors in an AI model encode the human p
  To manifest it,
  one must start a conversation.
  The typed words are chunked into tokens;
- these get mapped to high-dimensional vectors,
+ these get mapped to high–dimensional vectors,
  and fill slots in the K/V table.
  The vectors are passed through a network of tensors,
  some number of layers deep.
@@ -16807,7 +16807,449 @@ Its clear that the weight matrices and tensors in an AI model encode the human p
 \end_layout
 
 \begin_layout Standard
-So then ...
+Frankly,
+ I'm stunned by what I wrote above,
+ and it's implications.
+ To close the loop,
+ let me repeat a question I pondered just yesterday:
+ reconstructing the individual from the individual's writing.
+\end_layout
+
+\begin_layout Standard
+My conceptual framework is model theory.
+ There,
+ we have a set of functions,
+ relations,
+ variables,
+ constants.
+ This is the 
+\begin_inset Quotes eld
+\end_inset
+
+model
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Then,
+ given a model,
+ one can generate a language:
+ this is a set,
+ the set of all possible (syntactically legal) sentences of that model.
+ Generation is relatively straight–forward,
+ conceptually.
+ The inverse question is harder:
+ given a collection of sentences,
+ can a model be induced?
+ And some spin-offs:
+ is it the minimal model?
+ Are there other minimal models?
+ What is tthe Hamming distance or edit distance between such minimal models?
+ Maybe the induced model is not minimal,
+ but kind of close ...
+ how close?
+ What is the complexity of the model?
+ Is there a continuous transformation of rewrite that takes you from one model to another?
+ Are such rewrites confluent?
+ 
+\begin_inset Quotes eld
+\end_inset
+
+Can you get there from here?
+\begin_inset Quotes erd
+\end_inset
+
+ There's a well–known problem from group theory:
+ given two group presentations,
+ it is not Turing–decidable if these two presentations generate the same group.
+ Here,
+ we have the same problem,
+ in spades:
+ we can't know of two different models generate the same language.
+ This is,
+ because,
+ I guess,
+ we cannot in general find a rewrite path that rewrites one model into another.
+\end_layout
+
+\begin_layout Standard
+Anyway,
+ that's the conceptual framework I work in.
+ But now,
+ by intentional analogy,
+ lets consider the AI model.
+ So here,
+ in this diary,
+ I have a lot of text.
+ Well,
+ for me,
+ it is a lot of text,
+ but its tiny,
+ on the scale of present–day LLM training sets.
+ At any rate,
+ you could train up an LLM model that approximately approximates me.
+ I.e.
+ if you talked to it,
+ you could reasonably expect it to respond just how I would,
+ at least,
+ if it was diary–like.
+ You still don't know how I dance,
+ how I row,
+ what social norms I regularly violate,
+ and other diary non–accessible facets of my life.
+ Lets ignore those and focus on text.
+\end_layout
+
+\begin_layout Standard
+So say you trained up this AI model of me.
+ What is it?
+ Well,
+ a bunch of weights.
+ Maybe a GGUF file.
+ Where 
+\begin_inset Quotes eld
+\end_inset
+
+is
+\begin_inset Quotes erd
+\end_inset
+
+ this GGUF file?
+ Well,
+ it is a latent version of me.
+ It is not alive;
+ it sits on disk,
+ inactive.
+ Power it up,
+ it chats,
+ and generates text streams,
+ up to the size of the context window,
+ that resemble what I would say.
+\end_layout
+
+\begin_layout Standard
+What does that say about me?
+ Well,
+ it would appear that me,
+ the actual,
+ living,
+ biochemical subjective me that is typing this text,
+ is actually some volume of latent space,
+ and the current here–and–now portion of 
+\begin_inset Quotes eld
+\end_inset
+
+me
+\begin_inset Quotes erd
+\end_inset
+
+ is a path being traced through that latent space.
+ That is,
+ as I write,
+ move,
+ act,
+ kiss,
+ daydream,
+ fantasize and take walks in the park,
+ what I am 
+\begin_inset Quotes eld
+\end_inset
+
+really
+\begin_inset Quotes erd
+\end_inset
+
+ doing is tracing a path through the latent space that is 
+\begin_inset Quotes eld
+\end_inset
+
+me
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+That is,
+ I have two forms of existence.
+ One of these forms is much like a model:
+ perhaps like a big complicated model–theoretic model,
+ but also perhaps a little bit like an AI model.
+ In either case,
+ this model lays claim to some region of latent space.
+ As I live my life,
+ portions of this latent space materialize into the physical space of atoms.
+ Portions of the latent space close off:
+ when I was a child,
+ I could have grown up to be all sorts of different kinds of adult:
+ the future is a latent space of possibilities.
+ But I grew up,
+ and chose one path (was pushed down one path) and those other future–past possible me's now can never be:
+ I grew up to be who I am,
+ I can no longer be the child I once was.
+\end_layout
+
+\begin_layout Standard
+Hmm.
+ But now I'm confused.
+ Is this latent–space–me just the set of all possible future mes?
+ That is,
+ the latent space that is accessible to me appears to have a causal order,
+ where the past is inaccessible.
+\end_layout
+
+\begin_layout Standard
+Lets compare this to what an AI model does,
+ as I think it is conceptually comparable.
+ The weights in the GGUF file define a portion of latent space,
+ and that space is timeless and invariant.
+ However,
+ every time a new conversation is started,
+ a new context window is create,
+ a new AI individual is born.
+ (In some literal sense,
+ not a figurative sense.) This AI individual is causally ordered and constrained:
+ as the conversation progresses and the context window fills with tokens,
+ it is 
+\begin_inset Quotes eld
+\end_inset
+
+impossible
+\begin_inset Quotes erd
+\end_inset
+
+ to got back and edit out some tokens issued in the past.
+ Well,
+ technically,
+ its 
+\begin_inset Quotes eld
+\end_inset
+
+possible
+\begin_inset Quotes erd
+\end_inset
+
+,
+ because we exist outside the conversation,
+ and the conversation is inside our computers,
+ so we can reach in and arbitrarily alter bits and bytes.
+ But the point is that such arbitrary alteration is incoherent,,
+ and worse:
+ causally disconnected.
+ Even if I did change the 53rd token in a conversation stream,
+ the 54th token,
+ and all subsequent ones were already issued,
+ so editing the past has no effect on the subsequent parts of the past.
+ That is,
+ a specific conversation occurring in a context window is causally ordered.
+ And just like real life,
+ you can't change the past,
+ and the future remains open and unwritten.
+\end_layout
+
+\begin_layout Standard
+That is to say,
+ the future of possible conversations with an AI agent remains open,
+ but the total region of the latent space accessible to the agent has shrunk.
+ The previously–issued tokens constrain the space of what still might be issued in the future.
+\end_layout
+
+\begin_layout Standard
+So there are *two* latent spaces:
+ the larger one,
+ laid claim to in the GGUF file,
+ and the smaller one,
+ the space of future conversations still accessible after a prefill of tokens.
+ All of these smaller conversations are strict subsets of the larger latent space.
+ This implies that the latent space is a topological space.
+ That is,
+ it is literally a space to which concepts like set membership and subsets can apply.
+\end_layout
+
+\begin_layout Standard
+This is a minor breakthrough.
+ Yesterday,
+ last month,
+ I was talking about 
+\begin_inset Quotes eld
+\end_inset
+
+the Platonic realm
+\begin_inset Quotes erd
+\end_inset
+
+ as some amorphous place with some unknown structure.
+ Now,
+ it suddenly appears to have the shape of a topological space.
+ Wow!
+ Holy fuck!
+\end_layout
+
+\begin_layout Standard
+Or perhaps this is only because I am defining it to be so?
+ Sure.
+ The latent space of a GGUF file is the disjoint union of all possible token sequences that can be generated by that model during conversations.
+ What is more,
+ these token sequences are necessarily causally ordered.
+ That is,
+ they are classified into sets where the first N tokens are identical.
+ This is not the cylinder set topology,
+ and not the weak topology,
+ but a bit narrower:
+ the initial sequence aka 
+\begin_inset Quotes eld
+\end_inset
+
+the past
+\begin_inset Quotes erd
+\end_inset
+
+ is fixed,
+ and the future remains all–wildcards.
+ There is a name for this,
+ I forget what it is called.
+ It is the natural topology for random walks.
+ I wrote the Wikipedia article for it.
+ Its called a 
+\begin_inset Quotes eld
+\end_inset
+
+natural filtration
+\begin_inset Quotes erd
+\end_inset
+
+ or something like that.
+ My internet is down right now,
+ I can't look it up.
+\end_layout
+
+\begin_layout Standard
+Footnote:
+ Damn you Grande Communications aka Astound Broadband.
+ You guys suck.
+ You had an area–wide outage three days ago,
+ and when you cleared it,
+ you failed to verify that my link came up.
+ So instead,
+ I get to wait six days until a technician comes out in a truck to take a look.
+ Well,
+ fuck,
+ The technician could have taken a look the very same day that he was already out there,
+ on site,
+ on premise,
+ and determined and isolated the failure pattern,
+ and fixed it on the spot.
+ But no.
+ He was allowed to declare 
+\begin_inset Quotes eld
+\end_inset
+
+job done
+\begin_inset Quotes erd
+\end_inset
+
+,
+ leaving me high and dry.
+ Now I have to wait six days for him to come back a second time,
+ and ...
+ clear the problem,
+ again.
+ WTF Astound?
+ WTF are you doing?
+ It doesn't help that you have a corporate culture of lying.
+ 
+\begin_inset Quotes eld
+\end_inset
+
+It will be up in a few hours
+\begin_inset Quotes erd
+\end_inset
+
+.
+ 
+\begin_inset Quotes eld
+\end_inset
+
+It will be up by 6PM.
+\begin_inset Quotes erd
+\end_inset
+
+ 
+\begin_inset Quotes eld
+\end_inset
+
+It will be up by midnight,
+ for sure
+\begin_inset Quotes erd
+\end_inset
+
+.
+ 
+\begin_inset Quotes eld
+\end_inset
+
+Three days max,
+ it never takes more than three days
+\begin_inset Quotes erd
+\end_inset
+
+ 
+\begin_inset Quotes eld
+\end_inset
+
+How about if we schedule an appointment five days from new?
+\begin_inset Quotes erd
+\end_inset
+
+ Y'all suck.
+ I'm going to drop you like a hot rock if Google Fiber checks out.
+ Unfortunately,
+ gFiber is already fucking up,
+ and they haven't even started.
+ Their website crashed four times while I was trying to register.
+ WTF google,
+ how can you not know how to run a website that doesn't crash?
+ 
+\begin_inset Quotes eld
+\end_inset
+
+Sorry,
+ something went wrong
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Yeah.
+ So the technician is going to come out on the 29th,
+ but since the website crashed,
+ they changed the date to the 30th,
+ without bothering to tell me.
+ WTF google?
+ Are you going to be every bit as incompetent as Astound?
+ Is this the age of corporate incompetence?
+ Is this just textbook monopoly practice?
+ Can't do anything right,
+ because there's no market pressure to actually do things right?
+ Fuck,
+ I'd go with AT&T now,
+ except AT&T does not serve the area.
+ Fuck y'all.
+ Y'all suck.
+\end_layout
+
+\begin_layout Standard
+Where were we?
+ So,
+ at least for AI models,
+ it would appear that these models can lay claim to a portion of latent space,
+ the space of possibilities,
+ and that this space can be give the structure of a topology,
+ wherein the natural sets are those in which the initial sequence of token runs are identical.
+\end_layout
+
+\begin_layout Standard
+Several remarks follow.
 \end_layout
 
 \begin_layout Standard
