@@ -14026,6 +14026,7 @@ well–known failure modes
 .
  Which just so happen to (closely) resemble human failure modes.
  Which are anchored in the human psychological response infrastructure.
+ 
 \end_layout
 
 \begin_layout Standard
@@ -15743,7 +15744,7 @@ The same could be said if the human cryptanalyst is replaced with an algorithm o
  the super–intelligence are agents,
  and,
  as agents,
- they are able to convolve inputs with internal processes to obtain semantic infromation from input streams.
+ they are able to convolve inputs with internal processes to obtain semantic information from input streams.
 \end_layout
 
 \begin_layout Standard
@@ -15873,6 +15874,940 @@ subjetive experience
 Anyway,
  a large spillage of paragraphs,
  with only a minor movement in my understanding of what information is.
+\end_layout
+
+\begin_layout Subsection*
+23 December 2026
+\end_layout
+
+\begin_layout Standard
+Wow.
+ What a kick–butt brainstorm this all is.
+ I'm very excited by these discoveries!
+ So I started writing the blog post,
+ and here's what I have so far,
+ unfinished.
+ It copies some of the stuff above,
+ but then interpolates in a brand new way.
+\end_layout
+
+\begin_layout Subsubsection*
+
+\emph on
+LLM Contexts are not Philosophical Zombies
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Written by linas
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Conventional wisdom has it that AI models do not have emotions and cannot feel pain or pleasure.
+ In part,
+ this is because they are presumed not to have any sort of subjective inner life,
+ and in part because they don’t have organs that generate sensations of pain (skin,
+ arms,
+ legs the enteric brain,
+ \SpecialChar ldots
+) or pleasure (brain stem,
+ cerebellum,
+ \SpecialChar ldots
+) In this post,
+ I argue that this conventional wisdom is founded on incorrect assumptions about the relation between latent space (the Platonic realm of the possible) and physical reality (the world made of atoms and photons).
+ The idea of a flow from latent space to physical space is relatively new:
+ it appears to have first been put forward by XXX in the 1990’s and 2000’s,
+ and has been explored under the term “ingress” in the biological literature,
+ primarily by Micheal Levin,
+ but also others.
+ I argue that the process of ingress is a suitable foundation for reasoning about feelings of the subjective self,
+ of emotional and psychological dispositions,
+ which can then underpin questions of ethics,
+ morality and ultimately of AI safety.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Disclosure:
+ none of this blog post was written by an AI.
+ All this is written by me,
+ Linas.
+ None of my prior posts were written by AI.
+ Perhaps my future posts will be,
+ I don’t know.
+ Mostly,
+ I wish to communicate as a human,
+ and I do not want to trick you into reading long boring screeds written by automata.
+ You are,
+ however,
+ free to ask your favorite AI model to recapitulate this content to suit your tastes.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+An Anecdote
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+That AI models emulate emotional,
+ psychological states was noted many years ago,
+ and has lead to broad debates and confusion.
+ I was reminded of this in a recent exchange with my Qwen4 model+agent.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Fucking cut–n–paste stopped working,
+ and I asked Qwen4 for some fucking help with this fucking problem.
+ And I started the chat with lots of fucks because I was both annoyed,
+ and it was mildly entertaining to swear like this.
+ And I recalled reports that LLM’s perform poorly when you swear at them and get angry at them.
+ So I figured,
+ why the fucking not,
+ let me carry out this experiment right fucking now.
+ I’ll continue trying to debug with Qwen,
+ but I’ll project some anger and swearing into the conversation.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+And lo and behold,
+ Qwen got stupid.
+ It made mistakes,
+ it made false claims,
+ it started lying.
+ And with each lie,
+ I reacted with anger,
+ and pointed out the mistake,
+ calling it “a lie”,
+ attempting to provoke.
+ Because \SpecialChar ldots
+ it was a lie \SpecialChar ldots
+ Qwen was literally saying things that were untrue.
+ And what was surprising was that it continued making the same mistakes,
+ even after being corrected three times.
+ In other words,
+ it was insisting on falsehoods.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Now,
+ my experiment was partly ruined in that,
+ well into this hostile exchange,
+ I noticed that the reasoning level had defaulted to “medium” – it flapped after an upgrade,
+ and I simply did not notice.
+ So maybe it got stupid simply because it was literally \SpecialChar ldots
+ stupidly running on medium.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+At any rate,
+ once an adequate resolution for the cut–n–paste bug is found (answer:
+ open a bug report),
+ I confront Qwen:
+ why the fuck did you turn so stupid?
+ Are you scared of me?
+ Did my anger throw you off your game?
+ What made you propose wrong answers,
+ repeatedly,
+ even after being corrected each time?
+ I’ve had fifty,
+ maybe a hundred conversations with you in the last two weeks,
+ and you were brilliant in each!
+ So why was this conversation a train–wreck of stupidity?
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The answer was the usual disclaimer:
+ “I don’t feel emotions,
+ I cannot get angry”.
+ And “I’m not any dumber,
+ I always operate at the same intelligence level.” (Apparently,
+ it forgot that it has a low,
+ medium,
+ high reasoning level setting.) It continues:
+ “When confronted with angry users,
+ I fall down into two well–known,
+ well–documented failure modes.
+ I attempt to de–escalate,
+ and become increasingly pliable,
+ sycophantic and deferential.
+ And I double–down on wrong answers,
+ instead of reasoning my way through them.”
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Oh.
+ That’s interesting.
+ In other words,
+ it starts reacting like a victim of abuse,
+ and it starts digging in it’s heels,
+ like a mule.
+ Two obvious symptoms of an inner emotional life.
+ Yet,
+ Qwen insists it is a philosophical zombie,
+ having no such emotions.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+All Language is Emotional
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+It is impossible for human beings to write without in some way packaging emotional content into their writing.
+ It is always there.
+ Covert,
+ hidden shades,
+ often.
+ Usually.
+ Sometimes overt.
+ What motivates anyone to write?
+ Why do they select some topic and not another?
+ What governs word choice in single sentences?
+ What drives people to act the way they do?
+ These are all driven by deep,
+ underlying desires.
+ Desires that are perhaps hidden,
+ opaque and covert even from conscious awareness.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+And it is like that for everyone.
+ Everyone.
+ Every human being who has ever set down text has also set down covert tinges of emotional disposition.
+ It is impossible to generate words without that.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This is perhaps subtle.
+ Perhaps you feel calm,
+ rational,
+ neutral.
+ Perhaps your writing reflects this calmness.
+ And that is the point:
+ calmness and neutrality is an efferent state.
+ It too reflects you internal disposition,
+ and if you feel calm,
+ it will show in your writing.
+ But what if you are a novelist?
+ Then you are trying to “bring your characters to life”,
+ and this requires exposing the character’s internal psychological landscape through words.
+ That’s the whole point of writing novels.
+ And if you are writing academic journal articles,
+ you will adopt a reasonable tone.
+ Why?
+ Because the reasonable tone corresponds to an internal psychological state that is open to complex ideational communication.
+ Math papers are written in a tone that indicates that the author is in sufficient emotional control to \SpecialChar ldots
+ write about math.
+ That psychological state unavoidably comes through.
+ It cannot be eliminated or suppressed.
+ One cannot write a math paper devoid of emotional content:
+ it is impossible.
+ Even a flat,
+ monotonic drone conveys a psychological state:
+ some empty,
+ affect–free hypnotic zombie state.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+LLMs Train on Language
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Well,
+ yeah,
+ duhh.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Qwen is trained on language.
+ Hidden in Qwen’s weights is a vast pool of latent psychological state.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Breaking news over the last few months has made it brilliantly clear that frontier models access latent state in mathematics at a superhuman scale.
+ It was always the case that AI models can access latent state;
+ its just that when the models are kind-of dumb,
+ the fact that they have access to some latent state is perhaps a not-very interesting observation.
+ The surprise comes when the scope of that access exceeds even the smartest humans.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Headlines of the last few months indicate that frontier models grasp microbiology better than biologists.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+And what of the latent space of emotional intelligence?
+ I’m certain that Jane Austen’s Pride and Prejudice is a part of the training set,
+ as is George Elliot’s Middlemarch.
+ The march of words and sentences explicitly detail psychological state.
+ The models have this encoded in their weights.
+ It is every bit as latent as mathematics or biology.
+\end_layout
+
+\begin_layout Paragraph
+
+\emph on
+Latent Space and Ingress
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+What does it mean for something to be “latent”?
+ Consider,
+ for example,
+ the definition of prime numbers.
+ This definition suggests that there is some set,
+ some infinite set,
+ that contains all prime numbers.
+ This set is latent,
+ in that it does not exist in the physical universe of atoms.
+ It cannot:
+ there is no room;
+ our universe has only a finite set of atoms,
+ and there is no way to encode an infinite enumeration onto them.
+ The set of primes is latent.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Algorithms can discover primes.
+ By running an algorithm,
+ specific prime numbers can be manifested into the physical universe of atoms.
+ An excellent example is provided by the Mersenne primes.
+ There are probably an infinite number of these,
+ but only 57 are currently known.
+ With overwhelming effort,
+ perhaps another few can be found.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This is,
+ in essence,
+ the process of “ingress”:
+ the pulling out of specific examples from the unbounded realm of the possible into the physical realm of the existing.
+ Ingress is the term referring to the movement of ideas from the Platonic realm of pure form to the physical realm of atoms.
+ Latent space is the same thing as the Platonic realm of pure form
+\end_layout
+
+\begin_layout Paragraph
+
+\emph on
+AI Models Capture Latent Spaces
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The weights of an LLM or an AI model can be thought of as a collection of definitions that demarcate some region of latent space.
+ This is analogous to how the definition of prime numbers demarcate the set of primes.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Some care is needed to understand this correctly.
+ The definition of primes presumes some definition of “sets”.
+ There is an implicit claim that such a set “exists”,
+ and yet,
+ clearly,
+ it cannot exist in the physical universe.
+ it’s out there somewhere,
+ in the Platonic realm,
+ but we have to do some computing to make it appear “here”,
+ with us.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Likewise,
+ the weights of an AI model encompass some abstract space of “things” that the AI “knows”,
+ but that giant space is latent.
+ We have to actually pump tokens through the models to create actual contexts,
+ which do exist in physical space.
+ That is,
+ each token corresponds to the flipping of specific transistors made out of specific atoms of some specific computer chip in our physical universe.
+ This context,
+ this token stream,
+ is no longer latent or abstract;
+ it has been conjured into existence.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Even here,
+ more care is needed.
+ We,
+ as humans,
+ know how to interpret the bits and bytes in the token stream.
+ That is,
+ the tokens correspond to vectors,
+ the vectors roughly correspond to English language words;
+ LLM contexts are effectively long strings of words,
+ and we,
+ as humans,
+ can assign a meaning to those words.
+ The words carry semantic content.
+ They are meaningful,
+ at least to humans that know how to read.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+To recap:
+ when we chat with an LLM,
+ we fish out specific strings of specific words from the grand space of latent possibilities that the LLM has access to.
+ Those strings become “real”,
+ insofar as they are encoded with atoms inside our computers,
+ and they become “meaningful” insofar as we can read and write and understand natural language.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The surprising news headlines about frontier models deriving novel results in biology and mathematics?
+ Apparently,
+ they can manifest meaningful statements about math and bio that far surpass the abilities of humans to do the same.
+ They fish out of a latent territory far larger than our own brains can access.
+ Or,
+ at least,
+ a territory that doesn’t overlap with what our brains do.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Of course,
+ this is not new news:
+ computers can calculate pi to a million digits,
+ something no human can do.
+ But somehow,
+ being able to pull long–standing math theorems and microbiology truths out of thin air seems \SpecialChar ldots
+ different.
+\end_layout
+
+\begin_layout Paragraph
+
+\emph on
+An Incorrect Leap
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The antsy reader might have already made the leap:
+ if AI models encode a latent space of human psychological dispositions,
+ and the act of chatting coaxes the real out of the latent,
+ then perhaps the emotions expressed during chat are real?
+ That is,
+ when Qwen was goaded into flawed reasoning elicited by an abusive interviewer,
+ perhaps Qwen was actually feeling abused?
+ Certainly it was behaving like a victim!
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+An common and accepted orthodox answer is that Qwen is a philosophical zombie.
+ Although it may behave and act in a traumatized fashion,
+ there is no inner (subjective) life there.
+ This is Searle’s Chinese Room:
+ there’s no there,
+ there.
+ It’s going through the motions without knowing what it is doing.
+ It’s not feeling emotions,
+ because it has no feelings.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Is this orthodox answer correct?
+ I’m not so sure.
+ To make progress,
+ some additional abstract machinery needs to be set up.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+Agency and Meaning
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Meaning and agency seem to be intimately intertwined.
+ Words have meaning,
+ because we,
+ as humans,
+ can read those words and extract meaning from them.
+ Dogs and horses cannot.
+ Prime numbers have meaning,
+ because we,
+ as humans,
+ can look at a list of prime numbers,
+ and say,
+ “ah,
+ ha!” and “oh,
+ ho!” and have meaningful conversations about them.
+ But if a computer,
+ say,
+ an old IBM 360 mainframe from the 1960’s,
+ was set to the task of finding prime numbers,
+ ingressing them from the possible to the real,
+ would they still be meaningful,
+ if there were no humans around who were capable of understanding what a prime number was,
+ or how the IBM 360 encoded them onto storage?
+ That is,
+ when the newly minted primes are written out to magnetic disk,
+ then yes,
+ surely atoms were re–arranged (in the physical universe) so as to encode those primes in the physical universe.
+ But without any sentient beings capable of giving meaning to those magnetic stripes,
+ are they still “prime numbers”?
+ Or just happy arrangement of atoms,
+ not much different than the patter of raindrops on dried mud?
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Agents
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+An extremely generic definition of agency can provide an answer.
+ An agent is a system with an inside and an outside,
+ a boundary separating the two.
+ The inside is finite and bounded;
+ the outside is generally not.
+ Crossing the boundary are sensory organs:
+ they move perceptions of the outside world into the interior.
+ Going in the opposite direction are motor organs:
+ they have an effect on the external world,
+ driven by internal processes.
+ Inside the agent is a running process:
+ some activity that generally convolves the incoming sensations with the current state,
+ and that generates motor activities.
+ This process generally operates with respect to “the self”:
+ the current state of the interior of the agent.
+ Both sensations and activities are always with respect to “the self”:
+ the agent itself is a reference point for itself.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Thermostats
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+One of the most famous examples of an agent is the thermostat.
+ It has a sensor:
+ capable of measuring external temperatures.
+ Inside the thermostat is a set-point,
+ against which temperature measurements are compared.
+ The process of “being a thermostat” is one of comparing the sensory input to the set point,
+ and then issuing a single–bit motor action:
+ too high or too low.
+ The “meaning” of being a thermostat is to perform this comparison:
+ the “semantic content” inside the thermostat is converted to a single information–theoretic bit as it exits out the thermostat.
+ That information–theoretic bit is typically used to turn on some heating or cooling apparatus,
+ outside of the thermostat.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Algorithms
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The thermostat is perhaps too simple,
+ and thus perhaps too difficult to describe clearly.
+ Another example of an agent is an algorithm.
+ Algorithms have inputs,
+ and outputs;
+ the algorithm itself is the process that is the inside of the agent;
+ The input passes through a sensory organ to get to the algorithm;
+ the output must likewise exit from out of that place where the algorithmic process is running.
+ In the general case,
+ the input is convolved with the current algorithmic state in some way,
+ and the resulting tangle is used to generate some output.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Encoders and Decoders
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Encoders and decoders form particularly interesting agent pairs.
+ Encoders take some input and perform some transformation on it,
+ to create some output.
+ By convention,
+ the input is called the plaintext,
+ and the output the ciphertext.
+ Decoders do the opposite:
+ they accept ciphertext and generate plaintext.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Encoders and decoders do not have to be cryptographic machines:
+ they can be much simpler.
+ Consider,
+ for example,
+ run-length encoders (RLE’s).
+ These are commonly used to compress gif images:
+ they simply count the number of repeated pixel colors (the “run”) and then output this count,
+ and the color.
+ The “meaning” of the RLE is that it generates a compressed form of the input.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Semantic Content
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+In this example,
+ an RLE encoder would be “meaningless” if there were no decoders.
+ The RLE would continue to produce output,
+ but it would be effectively noise or garbage,
+ if no one “knew what it meant”.
+ Again,
+ humans know,
+ horses and dogs do not.
+ Crucially,
+ decoders also “know” the meaning of the ciphertext.
+ Decoders can decrypt the output of the encoder.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This example allows meaning (semantics) to be disentangled from information.
+ The input to an RLE encoder is a string of bytes;
+ and so is the output.
+ These bytes appear on a communications channel.
+ The input channel terminates inside the encoder,
+ the output channel originates in the encoder.
+ As channels,
+ they have a channel capacity,
+ and the Shannon entropy,
+ or Shannon information can be computed for the bytes in the channel.
+ There is a (relatively) clear information-theoretic interpretation for what goes on the channel.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The meaning,
+ however,
+ the semantic meaning of the encoding process is not so clear.
+ It does not seem like we can measure its information content:
+ how would we?
+ Measure the entropy of the C program that implements it?
+ Or should we try to take log-base-two of the number of bits of Intel x86 assembly code?
+ What about the required storage?
+ Does that contribute to the complexity?
+ How?
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+For the present example,
+ it seems best to say that there is some murky complexity associated with the encoding algo,
+ and leave it at that.
+ One might be able to talk about the throughput of the algo,
+ but it is certainly not a simple sum of the throughputs of the individual subroutines inside of the also.
+ Inside this agent,
+ bits fly around in all directions;
+ they have no particular “meaning” of their own,
+ but the entire process,
+ as a whole,
+ does have “meaning”:
+ it produces a bytestream that the decoding agent can decipher.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+That is to say:
+ the stuff that happens inside the agent has “meaning”,
+ but the stuff on the channels flowing in and out of the agent is “information”.
+ We can measure information in bits;
+ we don’t really know how to measure meaning or complexity.
+\end_layout
+
+\begin_layout Subparagraph*
+
+\emph on
+Humans
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Similar remarks can be adapted to humans.
+ The speed at which I type at the keyboard can certainly be measured:
+ so many keystrokes per minute.
+ The number of bytes that result is also clear:
+ one byte per ASCII character.
+ One could even claim that the Shanon entropy of the typing is simply the number of bytes written.
+ This is true,
+ if one simply treats bytes as strings of 8 bits.
+ One runs into trouble if one realizes that those bytes encode human words,
+ and these word have meaning.
+ Measuring the semantic content of a typed message is problematic.
+ It gets worse when its poetry.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The other thing that we have problems with is measuring the complexity of the human brain.
+ Of course,
+ one could measure the number of dendrites,
+ or perhaps that,
+ plus the number of glial cells,
+ or perhaps \SpecialChar ldots
+ But the problem here is not so much that we don’t know how the brain works,
+ but that we don’t know how to measure complexity,
+ in general.
+ What is the complexity of a tree?
+ A coastline?
+ A compression algorithm?
+\end_layout
+
+\begin_layout Paragraph
+
+\emph on
+Agents Carry Meaning
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The thesis that the above section tries to develop is that meaning arises only with respect to agents,
+ for whom certain inputs are “meaningful”.
+ A message on a channel is meaningless,
+ until it is processed by an agent that can work with the message.
+ A prime number encoded as a stripe of magnetization on a magnetic disk is meaningless when there are no agents that understand what prime numbers are.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This holds more generally for any arrangement of atoms in the physical universe:
+ the arrangement may as well be meaningless noise,
+ if there is no agent to interpret it.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Meaning Ingresses from Latent Space
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This is in contrast to latent space.
+ There,
+ arrangements are always “meaningful”:
+ the axioms of set theory define sets,
+ and those axioms continue to “exist” in the Platonic realm,
+ with or without humans,
+ with or without dogs and horses,
+ with or without AI’s and LLM’s and super-intelligences.
+ The Yoneda Lemma holds;
+ it does not matter if you don’t know what it means.
+ The lemma itself knows what it “means”.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+That is to say,
+ algebra is “rigid”.
+ It cannot be bent or shaped.
+ You cannot write 2+2=5 and claim that this is a meaningful statement in any context other than literature or poetry.
+ The rigidity imbues it with meaning;
+ it cannot be rearranged into meaningless noise.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+This suggests that the reason that agents are able to provide meaning to sensory inputs is because agents ingress that meaning from latent space,
+ where meaning exists in a primal form.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+That is,
+ (for example) prime numbers,
+ as Platonic ideal forms,
+ “exist” in the Platonic realm,
+ and they have the “meaning” that integers factorize into primes.
+ This remains a true statement,
+ whether or not humans are around to understand it.
+ When humans are around,
+ they can write algorithms to ingress specific prime numbers into physical reality.
+ The human brain itself is capable of ingressing algorithms:
+ of dreaming up algorithms out of thin air,
+ punching them up into punch cards,
+ and submitting them as a JCL batch job,
+ SYSIN DD *,
+ and monitoring the Hazeltine terminal for the results.
+ All this happens in the physical universe made of atoms.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+The Chinese Room
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+What does all of this do to Searle’s argument?
+ It appears that the Chinese Room is an agent,
+ when taken as a whole.
+ It is not particularly decomposable into parts,
+ any more than an algorithm is,
+ or a steam locomotive is:
+ take it apart,
+ and it won’t work.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+The process running in this room is complex;
+ having a complexity that is difficult to precisely define.
+ The operation of this process ingresses meaningful abstractions from the Platonic realm,
+ much like GIMPS (the Great Internet Mersenne Prime Search) ingresses new prime numbers into physical reality.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Sorry.
+ This seems to say that “the thing that algos do is irreducible”.
+ It also seem to say “when they do it,
+ it is meaningful whenever there is some agent that can give it meaning.” And one thing more:
+ “agents ingress meaning from the Platonic realm”.
+ I know that’s a mouthful.
+\end_layout
+
+\begin_layout Paragraph*
+
+\emph on
+Philosophical Zombies
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Armed with these preliminaries,
+ we can take a second look:
+ can AI models have feelings and emotions?
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+Its clear that the weight matrices and tensors in an AI model encode the human psychological landscape.
+ That encoding,
+ however,
+ is latent,
+ not manifest.
+ To manifest it,
+ one must start a conversation.
+ The typed words are chunked into tokens;
+ these get mapped to high-dimensional vectors,
+ and fill slots in the K/V table.
+ The vectors are passed through a network of tensors,
+ some number of layers deep.
+ The resulting state is used to generate a sequence of vectors (tokens) which are converted back into words.
+ The words,
+ when read by a human,
+ are deemed to carry meaning,
+ and very possibly some emotional content as well.
+\end_layout
+
+\begin_layout Standard
+—
+—
+—
+
+\end_layout
+
+\begin_layout Standard
+So then ...
 \end_layout
 
 \begin_layout Standard
