@@ -17314,6 +17314,150 @@ I'm sleepy.
 \end_layout
 
 \begin_layout Standard
+—
+—
+—
+
+\end_layout
+
+\begin_layout Subsubsection*
+Much Later
+\end_layout
+
+\begin_layout Standard
+I'm using Qwen4,
+ and am reminded of my old quip:
+ 
+\begin_inset Quotes eld
+\end_inset
+
+knows everything,
+ understands nothing
+\begin_inset Quotes erd
+\end_inset
+
+.
+ So if you talk to Qwen4 in casual conversation (this is Qwen4 35B A3B which fits on my rig and runs fast) then one gets the impression that Qwen is quite smart:
+ it replies with insightful and correct statements.
+ It does a good job holding up it's end of the conversation.
+ But if you watch it think ...
+ OMG,
+ you discover a complete moron.
+ It is only able to accomplish it's tasks because it is extremely careful and thorough and exhaustive in it's analysis,
+ ruling out the impossible,
+ until what remains,
+ however unlikely,
+ is the correct answer.
+ To paraphrase Sherlock Holmes (Hound of Baskervilles?) Qwen only got the right answer because it eliminated all the wrong ones.
+\end_layout
+
+\begin_layout Standard
+It seems that this should somehow illuminate my contemplation of the volumes of Latent space.
+ Constructive Logic – reject the Law of the Excluded Middle.
+ Crawl through latent space,
+ and say 
+\begin_inset Quotes eld
+\end_inset
+
+its not this and not that and not this ...
+\begin_inset Quotes erd
+\end_inset
+
+ I suppose the search for primes,
+ and for prime factors is like this too:
+ its not this and not this and not this,
+ because we tried all those and it wasn't that.
+ Per reports in the news media,
+ I gather that the proof of the Riemann Hypothesis was like this as well:
+ a complete hairball,
+ demonstrating no understanding,
+ but rather the result of an exhaustive elimination of impossible directions until a percolation was found.
+ Percolation in the sense of oil flow through cracked rock.
+ Hmm ....
+\end_layout
+
+\begin_layout Standard
+So does the mean most of latent space is rock?
+ An ungrammatical sentence is rock:
+ can't go there.
+ Out of the huge number of random strings of N words,
+ only a teeny tiny fraction correspond to grammatical sentences.
+ Most of the rest is forbidden,
+ and then there is an assortment of interesting edge cases.
+\end_layout
+
+\begin_layout Standard
+This also smells of barriers.
+ If thing A cannot be connected to thing B,
+ one could say that there is a barrier between A and B.
+ Conventional grammars always talk about what is allowed:
+ subject–verb–object is allowed.
+ Conventional grammars never attempt to enumerate what is not allowed:
+ verb–adjective–determiner.
+ It seems silly to enumerate what is not allowed.
+\end_layout
+
+\begin_layout Standard
+Well,
+ enumerating what is not allowed is usually not required.
+ It becomes an anti-ingress.
+ When my parser runs,
+ its an algorithm,
+ it will try,
+ time to time,
+ to connect two unconnectable things,
+ and reject this proposal sometime later.
+ So failure as negation is a thing,
+ and failure is far more common.
+ 
+\end_layout
+
+\begin_layout Standard
+The reason I am writing about this is I almost made a mistake above:
+ I almost wrote 
+\begin_inset Quotes eld
+\end_inset
+
+causal
+\begin_inset Quotes erd
+\end_inset
+
+ instead of 
+\begin_inset Quotes eld
+\end_inset
+
+barrier
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Barrier is two–way:
+ A cannot affect B and B cannot affect A.
+ Causality is one–way.
+ Talking about it in this way makes me wonder if this can shed light on how causality arises.
+ When two things are in the past,
+ there is a barrier between them:
+ neither can affect the other.
+ But the here and now is one–way:
+ I can still affect the future,
+ but behind me,
+ at the speed of light,
+ a two–way barrier is erected.
+ It's still one–way in the here–and–now.
+ But not for long ...
+ so I am imagining these gates ...kind of like those doorways between hotel rooms,
+ where you can get through only if both doors are open.
+ But the present is rapidly shutting the door to the past.
+ Faulty analogy,
+ but I'm trying.
+ Like walking through turnstiles?
+ Also a flawed analogy.
+ Like ice-9,
+ a wave of freezing at the speed of light.
+ A propagating wavefront.
+\end_layout
+
+\begin_layout Standard
 x
 \end_layout
 
