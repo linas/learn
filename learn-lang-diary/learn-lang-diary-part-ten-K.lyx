@@ -17458,6 +17458,93 @@ barrier
 \end_layout
 
 \begin_layout Standard
+—
+—
+—
+
+\end_layout
+
+\begin_layout Standard
+I love contemplating the obvious.
+ The obvious keeps hitting me over the head.
+ I am constantly surprised and amazed by the obvious.
+\end_layout
+
+\begin_layout Standard
+So,
+ for example,
+ I'm coding with Qwen,
+ and I am trying to coax Qwen into figuring out how to handle all the corner cased by inferring from my examples,
+ instead of beaning me over the head with a bottomless list.
+ But wait – this inference of a general model from a few examples is ...
+ what it is all about.
+ LLM's are inferring models from billions of examples.
+ One shot learners infer stuff from one example.
+ I have asked the reader of this diary to infer who I am from reading this,
+ and Jane Austen asks her readers to infer her characters from the descriptions she gives in her book.
+ This is what we do.
+\end_layout
+
+\begin_layout Standard
+But to tie this back to earlier diversions:
+ creating a model is the same as staking out a region of latent space.
+ A region of the possible.
+ When I write down a grammar,
+ I lay claim to the entire territory of sentences that grammar could ever generate,
+ even when this is an infinite set.
+ When I infer a grammar from a few examples,
+ I lay claim to a region of the possible,
+ such that the few examples lie firmly within that region.
+\end_layout
+
+\begin_layout Standard
+So I've been talking about ingress,
+ but I guess there's an outgress as well.
+ I come up with shit,
+ and the shit says 
+\begin_inset Quotes eld
+\end_inset
+
+oh hey you way over there,
+ you are part of my possible.
+ You are no longer an amorphous blob of nothingness.
+ You are being sliced and diced into organizational divisions and regions.
+\begin_inset Quotes erd
+\end_inset
+
+ Hmmm.
+ Its late night,
+ I need to go to sleep,
+ but this feels like another important idea.
+ 
+\end_layout
+
+\begin_layout Standard
+Am I just sloppily,
+ lazily reinvention Kripke semantics in some brain–damaged,
+ utterly childish fashion?
+ Possibly.
+ I am trying to figure out how the present moves into the future.
+ It would be premature to say 
+\begin_inset Quotes eld
+\end_inset
+
+oh,
+ its all modal logic
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Perhaps modal logic could be useful here,
+ but I don't yet see how.
+\end_layout
+
+\begin_layout Standard
+TODO:
+ find and read a good book on modal logic?
+\end_layout
+
+\begin_layout Standard
 x
 \end_layout
 
