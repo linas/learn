@@ -17544,6 +17544,112 @@ TODO:
  find and read a good book on modal logic?
 \end_layout
 
+\begin_layout Subsection*
+24 Dec 2026
+\end_layout
+
+\begin_layout Standard
+I've been fucking around with the AtomSpace for the last few weeks,
+ and I am not sure why I am doing it.
+ My chain of logic goes like this:
+ I want to work on the archeo project.
+ I want to flow that,
+ the crawler,
+ through atomese sensory,
+ and then sore results in atomese rocks db.
+ Why?
+ In principle,
+ I could ask an LLM to just create a crawler,
+ ad hoc.
+ In practice,
+ I know I cannot.
+ Last year,
+ I was asking Claude to write ad oc tools,
+ and it was generating spaghetti code.
+ Don't care,
+ the spaghetti worked.
+ As long as what I asked for was simple.
+ Soon as I tried sculpting it into something better,
+ nicer looking,
+ I hit a wall.
+ Every change request took too long and broke something else,
+ and I had to start paying attention to system architecture.
+ So it took a lot of annoying effort on my part to get Claude to do the right thing.
+ I was shoveling slop,
+ and it was not fun.
+ It was also slow:
+ each change request took longer and longer because the code base got larger and larger.
+\end_layout
+
+\begin_layout Standard
+Well,
+ back then,
+ I did not have access to architecture agents.
+ The concept of having multiple agents each doing a sub–task was still new back then.
+ I was already able to keep Claude grinding all night.
+ Adding agents to supervise might have saved me from having to shovel slop,
+ but would probably have increased wall–clock time.
+\end_layout
+
+\begin_layout Standard
+If I had access to $10K or $100K tokens a month,
+ maybe I could get agents to design and build the system that I want.
+ But I don't have access to this.
+ That code would do what I asked for,
+ only the agents would know how it worked.
+ And ...
+ umpf.
+\end_layout
+
+\begin_layout Standard
+This devolves int a why–bother question.
+ If I had access to unlimited time in the frontier models,
+ I could ask those models to do all kinds of sysadmin tasks for me,
+ assuming I could trust them to not destroy everything.
+ And if I had that kind of super–assistant,
+ then ..
+ of course,
+ the nature of my questions would change,
+ and my activities too.
+ But I don't.
+ So what should I do?
+ Go drink margaritas on the beach until my personal unlimited frontier model arrives,
+ to answer to my every whim?
+ Its a plausible course of action.
+ I won't be taking it.
+\end_layout
+
+\begin_layout Standard
+What other choices do I have,
+ in the current present?
+ What,
+ find someone with deep pockets who will let me burn $100K tokens a month?
+ I understand the frontier model guys are burning $100K an hour.
+ I should have gotten a job at these companies five years ago ...
+ but I didn't.
+ So I'm SOL,
+ and I see no viable path towards getting in there.
+ This is balanced on the fact that I just kind of don't feel like hustling.
+ I hate the hustle.
+\end_layout
+
+\begin_layout Standard
+So the alternatives of what I can get access to *right now* and what I don't want to do because it's unpleasant sharply limits my choices.
+ So I'm plinking with peanuts,
+ cause I have nothing better to do,
+ and no path towards anything fancier or whiz–bangier.
+\end_layout
+
+\begin_layout Standard
+Should I change direction?
+ Maybe.
+ How?
+ I will have to continue to slowly ponder this.
+ The opportunities are few,
+ there are not many open doors.
+ Hmmm.
+\end_layout
+
 \begin_layout Standard
 x
 \end_layout
