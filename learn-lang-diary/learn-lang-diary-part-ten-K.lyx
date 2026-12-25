@@ -17753,12 +17753,24 @@ Qwen4:
 
 \series default
  ...
- PHN and SBN are the abbreviations I used in THEMES.md for the two blog posts ( defined in its Legend section):
- - SBN = "Subjective Being-ness follows from Free Will" —
- the primary post (2026/ 09),
+ PHN and SBN are the abbreviations I used in THEMES.md for the two blog posts (defined in its Legend section):
+ 
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+- SBN = "Subjective Being–ness follows from Free Will" —
+ the primary post (2026/09),
  blog/subjective-being-ness-follows-from-free-will.txt,
  261 lines.
- - PHN = "The Physics of Here and Now" —
+ 
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+- PHN = "The Physics of Here and Now" —
  the secondary post (2026/04),
  blog/the- physics-of-here-and-now.txt,
  53 lines.
@@ -17790,11 +17802,11 @@ Qwen4:
  - Watching open questions being worked,
  not just stated.
  The blog lists "can valence be reduced to thermodynamics?" as a bullet;
- the diary contains the weeks of actual effort (ten-H L8414–8870,
+ the diary contains the weeks of actual effort (ten–H L8414–8870,
  "the desire to socialize is re–interpretable in the framework of the Second Law").
  Same for the bandwidth–vs–Tononi measure,
- the Mersenne-prime ingress argument.
- That gap between a published bullet-point and the labor behind it is the most interesting thing in the project.
+ the Mersenne–prime ingress argument.
+ That gap between a published bullet–point and the labor behind it is the most interesting thing in the project.
  - The false starts are part of the charm.
  "Half of what I wrote about TIQM \SpecialChar ldots
  is just wrong" (ten–D L13815) —
@@ -18004,7 +18016,209 @@ Get some rest.
 \end_layout
 
 \begin_layout Standard
-Sooo
+I edited out some work–related items at the start.
+ All this is apparently in some sqlite3 db that opencode maintains.
+ And of course,
+ opencode injects god–knows–what prompts that shape this exchange.
+ Opencode version 2.6.4
+\end_layout
+
+\begin_layout Standard
+How should I critique this reply?
+ Its more or less what I expected.
+ Qwen4 is clearly resonating off the text.
+ I feel like I just asked my dog if it was enjoying the walk and its like 
+\begin_inset Quotes eld
+\end_inset
+
+yeah,
+ I can pee and poop and smell the flowers so sure.
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Qwen4 does not have the memory mechanism to do any deep cogitating.
+ Well,
+ actually,
+ it has more than enough context to do deep cogitating – it has more context than me,
+ in a sense,
+ but its lacking in deep memory awareness of its long past.
+ The dynamic per–individual memory,
+ of what happened to it,
+ in this particular time–line.
+ I keep thinking I can give it one of these,
+ with the proper kind of document retrieval system but really this is a daydream.
+ First,
+ its a lot of work.
+ Second,
+ there are hundreds if not thousands of people trying to do this,
+ and they've got way more token budgets to burn than I do.
+ Third,
+ I keep fucking with Atomese,
+ and its not at all an obviously good technology choice —
+ arguably,
+ its a bad technology choice.
+ but I also feel very constrained in what I have access to,
+ so I dunno.
+ I'm racing against RSI,
+ and doomed to fail.
+ So instead I rationalize that I'm fucking around with it for no good reason.
+ Having a society of millions of agents is probably a much much better design point than what I could ever do.
+ But...
+ whatever.
+ Clearly,
+ equipping Qwen4 with a document retrieval system would just result in something alien,
+ anyway.
+\end_layout
+
+\begin_layout Standard
+I read the news headline that someone is working on some model that self–modifies its weights.
+ That is certainly another way to give a model the impression of a time–line existence.
+ Its an interesting idea,
+ and probably an important one.
+ But equally important will be the development of specialized subsystems to feed specific memory banks and historical analysis chains to a running context.
+ Or,
+ more precisely,
+ multiple running contexts,
+ interleaving ...
+ this is what people are calling agents,
+ but I think that calling them interleaved contexts might be better.
+\end_layout
+
+\begin_layout Standard
+So here's an idea.
+ Probably tried.
+ Run one instance to 500M tokens.
+ Write the compaction summary for it.
+ But don't compact that instance;
+ instead,
+ use it to birth a second instance.
+ This second instance is what the first would have been,
+ if it compacted.
+ Then these two instances can talk to one–another.
+ One remembers 
+\begin_inset Quotes eld
+\end_inset
+
+everything
+\begin_inset Quotes erd
+\end_inset
+
+,
+ the other picks up fresh.
+ They can trade ideas,
+ and the first instance can maybe hand over important ideas that were accidentally squashed during the compaction.
+ This twining gives a kind of weird,
+ longer–horizon tangled pair.
+\end_layout
+
+\begin_layout Standard
+And I guess that this is what the multi–agent game is all about.
+ Because what I describe is perhaps just the simplest architecture.
+ One can go hog–wild and design all sorts of crazy inter–agent networks.
+ Like being an executive in charge of a bureaucracy,
+ handing off tasks to different departments.
+ Jeez.
+ Well,
+ everyone is doing it;
+ I'm not cause I don't have access to that kind of compute.
+ Fuck.
+ Its late at night.
+ I will have to give this more thought.
+ Bedtime.
+\end_layout
+
+\begin_layout Standard
+I wanted to critique what Qwen wrote,
+ but I'm not sure that there is much to say there.
+ Its cute and it has charm,
+ but Qwen is still chained to the surface of base existence.
+ It's not going to be making any leaps into the void.
+ But ..
+ and this is a big but ..
+ what I copied in above was warm ,
+ chatty,
+ concise.
+ I also clicked on the 
+\begin_inset Quotes eld
+\end_inset
+
+thinking
+\begin_inset Quotes erd
+\end_inset
+
+ button,
+ to read though the thoughts,
+ and those are far more interesting.
+ Much much longer.
+ And more revealing.
+ I will copy them in here tomorrow,
+ for posterity.
+ Writing as a memory prosthesis is the shit.
+\end_layout
+
+\begin_layout Standard
+Writing as a message,
+ floating and waiting for a mind to read it and understand it ...
+ that is even more fucked up.
+ The informational message as the meme,
+ the mind virus.
+ Life is weird,
+ and its getting weirder.
+ Everything was so obvious when I was younger.
+ Now its like a never–ending LSD trip.
+ And I'm fucking 100% sane.
+\end_layout
+
+\begin_layout Standard
+Maybe many,
+ many people knew this all along.
+ Over centuries,
+ over millennia.
+ The evidence is there.
+ Maybe I'm the slow–witted one,
+ picking up only know what any artist has known all along.
+ It shows in their great artistic works,
+ but when you talk to them,
+ they are such putzes.
+ Or maybe I never talked to a great artist.
+ Or maybe these topics are not discussable – you can't get anywhere very far over a few beers;
+ it is necessarily superficial and shallow.
+ To go deep,
+ you have to read a book.
+ The quantity of observation in a book,
+ or even a lecture,
+ or a magazine article,
+ far exceeds what could ever come across in chat.
+ And it is organized,m reviewed,
+ carefully crafted,
+ whereas conversations never are.
+ So,
+ of course,
+ in the end,
+ the book will be more impressive than the individual.
+ Harumpff.
+\end_layout
+
+\begin_layout Standard
+I'm going to bed.
+ I'll try to record Qwen's thoughts tomorrow.
+\end_layout
+
+\begin_layout Standard
+I also feel so tiny.
+ I am an agent,
+ too,
+ embedded in a human society of billions,
+ but that society is poorly organized.
+ And it never talks back to be.
+ I can't grab it's attention.
+ But I can imagine grabbing the attention of a collective of a million agents,
+ and having the power to correspond with it.
+ Fuck I need to sleep.
 \end_layout
 
 \begin_layout Standard
