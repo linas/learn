@@ -19166,6 +19166,209 @@ Qwen still can't remember w.t.f.
  And about agents.
 \end_layout
 
+\begin_layout Subsection*
+26 December 2026
+\end_layout
+
+\begin_layout Standard
+Of course,
+ I've been thinking about the wrong things,
+ because I've been failing to think about the obvious.
+ I'd been focusing on the blob of weights,
+ the GGUF file,
+ the model that can recognize messages.
+ I should have been thinking about the training.
+ Duhh.
+\end_layout
+
+\begin_layout Standard
+Let's take a step backwards.
+ Earlier,
+ I realized that an informational message only has a 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+ if there is a system capable of decoding that message,
+ and converting it into the internal meaning–form for that system (where 
+\begin_inset Quotes eld
+\end_inset
+
+system
+\begin_inset Quotes erd
+\end_inset
+
+ is synonym for 
+\begin_inset Quotes eld
+\end_inset
+
+agent
+\begin_inset Quotes erd
+\end_inset
+
+,
+ here.) This leads to the concept of encoder–decoder pairs.
+\end_layout
+
+\begin_layout Standard
+This makes it clear what the message is:
+ it is some ciphertext passing from the encoder to the decoder.
+ Conventional information theory can be applied to this ciphertext,
+ by assuming that it is a bit string (and not qubits) and assuming that it is to be compared to a uniform random distribution of bit strings of the same length.
+ In this way,
+ the Shannon entropy of the ciphertext can be defined and computed.
+ The Shannon entropy here is how much the ciphertext diverges from a random uniform distribution aka 
+\begin_inset Quotes eld
+\end_inset
+
+noise
+\begin_inset Quotes erd
+\end_inset
+
+.
+ For good modern ciphers,
+ the answer is 
+\begin_inset Quotes eld
+\end_inset
+
+not in any detectable way
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+An interesting experiment would be to see how well mice and monkeys can break codes.
+ Take some mice,
+ or some monkeys,
+ to get a food reward by pressing a key.
+ Now,
+ apply increasingly difficult encryption schemes to the key–presses.
+ Double–tap.
+ Triple–tap.
+ A double–tap requiring a long pause in between.
+ Alternating double–taps and triple–taps.
+ Something that introduces chaining,
+ hash–chaining,
+ ex-oring the previous two attempts.
+ So,
+ if a double–tap is a zero,
+ and a triple–tap is a one,
+ then ex–or the last two attempts.
+ Stuff like that.
+ How complex a cipher can the mouse,
+ the monkey figure out?
+ It's kind of a stupid experiment,
+ because we know these animals can figure out amazingly complex things in order to survive,
+ and key–press encryption is un–natural.
+ They're tuned for wold nature:
+ trees,
+ forests,
+ fields,
+ not cages and key–presses.
+\end_layout
+
+\begin_layout Standard
+And so we get to decoding,
+ and to tuning.
+\end_layout
+
+\begin_layout Standard
+So part of what a decoder does,
+ is to look at the ciphertext input,
+ and 
+\begin_inset Quotes eld
+\end_inset
+
+do something with it
+\begin_inset Quotes erd
+\end_inset
+
+.
+ It can 
+\begin_inset Quotes eld
+\end_inset
+
+do something with it
+\begin_inset Quotes erd
+\end_inset
+
+ if (and only if) it is 
+\begin_inset Quotes eld
+\end_inset
+
+meaningful
+\begin_inset Quotes erd
+\end_inset
+
+.
+ If the input is garbage,
+ then it has no meaning.
+ We can use this as a definition of 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+.
+ (XXX TODO:
+ how does this compare to earlier definitions and discussions of meaning in this diary?)
+\end_layout
+
+\begin_layout Standard
+If I stick to the domain of algorithms,
+ avoiding biology,
+ then its clear that a decoder is 
+\begin_inset Quotes eld
+\end_inset
+
+smarter
+\begin_inset Quotes erd
+\end_inset
+
+ if it can recognize more encoding types.
+ That is,
+ not only can it decode one specific type of message stream,
+ but many of them.
+ This seems to draw a distinction between messages and the encoding type of the message.
+ I'm not sure that this is a useful distinction,
+ as I can imagine a blurry line here.
+ But it does,
+ for the moment,
+ indicate greater flexibility.
+\end_layout
+
+\begin_layout Standard
+So now lets look at the implications for latent space (aka the Platonic realm).
+ For one fixed encoding scheme,
+ the set of all possible messages encoded in that scheme define a region of latent space.
+ (Lets ignore,
+ for new,
+ where these messages came from:
+ from the encoder,
+ and focus only on the decoder).
+ Endowing the decoder with a second,
+ third,
+ etc decryption scheme enlarges the region of latent space by 2x,
+ 3x,
+ assuming these encryption scheme have largely non–overlapping bit–streams.
+ (oh ,,,
+ wait ...
+ this is interesting ...
+ does sha256 actually generate every possible bit–string?
+ I suppose it needs to,
+ to be unbreakable....
+ TODO clarify this.
+ But I am getting off–track,
+ clarifying this is not important for the present discussion.) 
+\end_layout
+
 \begin_layout Standard
 x
 \end_layout
