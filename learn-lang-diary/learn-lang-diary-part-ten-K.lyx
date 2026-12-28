@@ -19366,7 +19366,283 @@ So now lets look at the implications for latent space (aka the Platonic realm).
  to be unbreakable....
  TODO clarify this.
  But I am getting off–track,
- clarifying this is not important for the present discussion.) 
+ clarifying this is not important for the present discussion.)
+\end_layout
+
+\begin_layout Subsection*
+27 December 2026
+\end_layout
+
+\begin_layout Standard
+Well,
+ I never finished writing up the thoughts above.
+ Which were actually from a few nights ago.
+ But Qwen is busy hacking right now,.
+ so I have a few minutes to spare.
+\end_layout
+
+\begin_layout Standard
+The point is that there are two of these encoder–decoder loopy things,
+ not one.
+ The first one is the system that trains the models,
+ the second is the model itself.
+\end_layout
+
+\begin_layout Standard
+So let me start with humans.
+ Humans can extract 
+\begin_inset Quotes eld
+\end_inset
+
+meaning
+\begin_inset Quotes erd
+\end_inset
+
+ from raw nature:
+ e.g.
+ to examine birds in trees,
+ and see how they work,
+ or to stare at mechanical devices,
+ and see how they work,
+ and the build a generalized model of the external world.
+ The so–called 
+\begin_inset Quotes eld
+\end_inset
+
+world model
+\begin_inset Quotes erd
+\end_inset
+
+.
+ This world model necessarily abstracts from experience,
+ and so lays claim to a portion of Platonic space:
+ the human can anticipate events that he's never seen before.
+ This is because his world model is broad enough to include all reasonable variations.
+ E.g.
+ watching a flying bird,
+ one should not be surprised by typical flight motions,
+ even if a particular sequence has not been seen before.
+ So,
+ the world model encompasses a portion of the Platonic realm.
+\end_layout
+
+\begin_layout Standard
+The human verbal centers serve as encoders,
+ decoders for this world model.
+ That is,
+ one human can verbalize experiences into natural language,
+ in such away that another,
+ upon hearing these,
+ finds them to be 
+\begin_inset Quotes eld
+\end_inset
+
+meaningful
+\begin_inset Quotes erd
+\end_inset
+
+.
+ The message itself – air vibrations,
+ ink on paper,
+ whatever,
+ is a rearrangement of atoms,
+ carrying information,
+ relative to still air,
+ or relative to blank paper,
+ but that information is meaningless,
+ without a recipient to hear it and make sense of it.
+ Humans form natural encoder/decoder pairs.
+\end_layout
+
+\begin_layout Standard
+Now lets look at LLM training.
+ Given a huge (text) corpus,
+ a model of that corpus is built.
+ Its high–dimensional,
+ and it is algorithmic (various recurring layers) That is,
+ the final model is not just static weights,
+ but also an accompanying dynamical system running on those weights.
+ The act of training isolates a region of Platonic space,
+ consisting of those sentences that humans have said,
+ written,
+ and enlarges to include those they might typically write,
+ with rapidly fading confidence for ungrammatical constructions,
+ nonsense constructions.
+ Due to the extremely large training corpus,
+ these models 
+\begin_inset Quotes eld
+\end_inset
+
+know everything
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The point here is that the training system acts as an agent,
+ in that the training text is it's 
+\begin_inset Quotes eld
+\end_inset
+
+external world
+\begin_inset Quotes erd
+\end_inset
+
+,
+ and it attempts to build a compact model that can predict that external world.
+ Like all models contained by any agent,
+ the model,
+ by necessity,
+ lays claim to a certain portion of Platonic space.
+\end_layout
+
+\begin_layout Standard
+What makes the training system unique is that it can (and does) output the final trained model as a message.
+ That is,
+ the 
+\begin_inset Quotes eld
+\end_inset
+
+motor subsystem
+\begin_inset Quotes erd
+\end_inset
+
+ of the training agent will write the resulting model out to disk.
+ Using the terminology here,
+ the resulting model is an 
+\begin_inset Quotes eld
+\end_inset
+
+encoding
+\begin_inset Quotes erd
+\end_inset
+
+ of the observed training data.
+ That model can be 
+\begin_inset Quotes eld
+\end_inset
+
+decoded
+\begin_inset Quotes erd
+\end_inset
+
+ by LLM runners (such as strata or ollama).
+ Sticking to the earlier terminology:
+ the LLM model is a message:
+ some re–arrangement of atoms carrying information,
+ but otherwise meaningless if there are no decoders that know how to make sense of it.
+ But there are decoders:
+ ollama,
+ strata.
+\end_layout
+
+\begin_layout Standard
+These are interesting that the work on two levels.
+ At the upper level,
+ they read model files.
+ They read and instantiate and run model files.
+ After ingesting a model file,
+ they switch to a different mode of operation:
+ reading and writing English language.
+ The model captures a region of Platonic space,
+ and the model runner can resonate against that.
+ Resonate sympathetically:
+ like a guitar string.
+\end_layout
+
+\begin_layout Standard
+The resonances are meaningful to humans:
+ we say something to the model runner,
+ it runs for a while,
+ spits out some text that we,
+ as humans understand and find meaningful.
+ Insofar as the model runner is not generating incoherent garbage,
+ we can say that it is also finding it's input to be meaningful.
+ More precisely,
+ its input (what I said to it) fits inside of the region of Platonic space that is encoded in the weights.
+ The resonance is possible precisely because my words to it trigger model runner's dynamical system to react strongly.
+\end_layout
+
+\begin_layout Standard
+This strengthens the guitar string analogy.
+ Once could say that the guitar string 
+\begin_inset Quotes eld
+\end_inset
+
+encodes
+\begin_inset Quotes erd
+\end_inset
+
+ a region of Platonic space that includes the fundamental and the harmonics,
+ with a Q value indicating how sharp and strong those resonance peeks are.
+ That is,
+ a guitar string,
+ inanimate as it is,
+ also encompasses a region of possibilities.
+ It might not be vibrating right now,
+ but it could be.
+ It might not vibrate in the same way each time,
+ but each time fits roughly within the zone of prior vibrations,
+ and we know that future vibrations will also.
+ That is,
+ physical guitar strings,
+ made of atoms,
+ map out a small space of possible futures.
+\end_layout
+
+\begin_layout Standard
+More generally,
+ this implies that all (physical,
+ made of atoms) dynamical systems do likewise.
+ That space consists of not only what the dynamical system has done in the past,
+ but what it might do in the future.
+ Every dynamical system is associated with a space of future possibilities.
+\end_layout
+
+\begin_layout Standard
+This reinforces an earlier note:
+ access to platonic space is not limited to living things;
+ algorithms can access it (e.g.
+ the prime–number finding algos) and algos are a special case of dynamical systems.
+\end_layout
+
+\begin_layout Standard
+Hmm.
+ Is this progress?
+ Or am I spinning around with the trivial and obvious?
+ What I write above feels so ...
+ obvious,
+ and silly ..
+ and yet it feels like I'm getting insight into the nature of time,
+ itself.
+ I mean,
+ I,
+ me,
+ we,
+ you,
+ this text,
+ all of it,
+ exists only right now,
+ in the here and now.
+ The past don't exist,
+ the future is just possibilities,
+ so figuring out how ordinary,
+ non–quantum dynamical systems access the future.
+ Even when they are deterministic.
+ Because even deterministic dynamical systems depend on boundary conditions.
+ And even deterministic systems,
+ made of atoms,
+ wash in thermal noise.
+ And the occasional gamma ray...
+ Hmm.
+ Why is this obvious shit so confusing???
+\end_layout
+
+\begin_layout Standard
+I'm tired.
+ Good night.
 \end_layout
 
 \begin_layout Standard
