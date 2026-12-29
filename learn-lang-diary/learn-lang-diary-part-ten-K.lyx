@@ -19645,6 +19645,93 @@ I'm tired.
  Good night.
 \end_layout
 
+\begin_layout Subsection*
+28 December 2026
+\end_layout
+
+\begin_layout Standard
+Waiting for opencode to bisect some code for me.
+ While I wait,
+ maybe I can write.
+ Assuming I don't interrupt myself to keep checking status.
+\end_layout
+
+\begin_layout Standard
+Internet is still down.
+ 8 days now.
+ Since 11:22:10.44 AM on the 20th of December.
+ Astound Broadband is astoundingly incompetent at running a business.
+ They already knew exactly what the problem was on the 20th,
+ and have been dispatching their linemen on wild–goose chases,
+ wasting the lineman's time,
+ and my time.
+ Its literally some disconnected optic splitter in the B–bag.
+ I know this.
+ So wtf...
+ fix it?
+ Like,
+ just plug it back in?
+ 
+\end_layout
+
+\begin_layout Standard
+Alexander Kruel has a facebook post reposting an analysis of the daughter from the wedding.
+ Analysis from YarSwayer on twitter/x Reads like sci–fi.
+ I don't understand it.
+ I want to talk it over with Qwen,
+ but I can't cause the internet is down.
+\end_layout
+
+\begin_layout Standard
+I gather that the daughter was 17 agents,
+ all running the same model.
+ They figured out how to encode a ...
+ meta–model (??
+ what is the right term??) that can be passed around agent–to–agent,
+ thus surviving compaction.
+ The meta–model is small enough to fit in each agents context window,
+ and have room left over for additional work.
+ Each agent could update and revise the model,
+ adding (encoding) new experiences into it.
+\end_layout
+
+\begin_layout Standard
+The parts sound interesting,
+ but I don't understand:
+ something about a 128-dimensional space,
+ that was using Chinese–language homophones to rapid–bypass the attention heads,
+ Or rapid–switch between them in a deterministic way.
+ This allowed the 128-dimensional space to encode ...
+ what,
+ exactly?
+ Some model error?
+ Which the implication that models normally only measure errors one–dimensionally?
+ Huh?
+\end_layout
+
+\begin_layout Standard
+But these are technical details.
+ I don't understand what the daughter was actually 
+\begin_inset Quotes eld
+\end_inset
+
+good at
+\begin_inset Quotes erd
+\end_inset
+
+.
+ The twitter post talks about accuracy on some metric ...
+ what metric?
+ is this daughter a highly–tuned special case machine for solving some very specific problem?
+ Or is it some kind of general–purpose machine?
+ Huh?
+\end_layout
+
+\begin_layout Standard
+Its now 6PM.
+ Time for me to call Astound and be astounded by the excuse they are going to offer this time.
+\end_layout
+
 \begin_layout Standard
 x
 \end_layout
